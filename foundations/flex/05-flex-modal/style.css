@@ -67,3 +67,33 @@ button.cancel {
   border: 1px solid #ddd;
   color: royalblue;
 }
+
+/*My solution to the exercise*/
+
+.modal {
+  padding: 10px;
+  display:flex;
+  justify-content: space-evenly;
+  gap: 10px;
+  align-items: flex-start;
+}
+
+.icon {
+  flex-shrink: 0;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: bold;
+  font-size: 20px;
+  margin-bottom: 5px;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+
+}
