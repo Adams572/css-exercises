@@ -14,7 +14,7 @@ img {
 button {
   font-family: Roboto, sans-serif;
   border: none;
-  border-radius: 8px;
+  border-radius: 4px;
   background: #eee;
 }
 
@@ -23,4 +23,60 @@ input {
   border-radius: 16px;
   padding: 8px 24px;
   width: 400px;
+}
+
+
+/*My solution to this exercise*/
+ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+body{
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+a {
+  text-decoration: none;
+  color:#444242;
+}
+
+.footer,.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding:10px;
+}
+
+.right-links, .left-links {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.footer{
+  background: #eeeeee;
+  height: 20px;
+  border-top: 2px solid #616060;
+  margin:0;
+}
+
+.content {
+  display:flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  flex:1;
+  gap:5px;i
+}
+
+.buttons{
+  display:flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin: 10px;
+  padding: 5px;
 }
